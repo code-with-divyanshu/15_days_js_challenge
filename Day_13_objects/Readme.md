@@ -20,12 +20,12 @@ Exactly 10 is not low: stockPatch('sugar', 10) gives { sugar: 10, sugarLow: fals
 Write deliveryLine(order). The order has an id and a customer object, and the customer has a name and maybe an address object with an area and a city. Return the text Order 101 to Anjali, Koramangala, Bengaluru: the word Order, the id, to, the name, then the area and the city, with a comma and a space between the last three.
 When the customer has no address, return Order 102: Ravi picks up at the stall instead: the word Order, the id, a colon, then the name and picks up at the stall.
 
-## 4. publicProfile: a profile without the private details
+## 5. publicProfile: a profile without the private details
 
 Write publicProfile(customer). Return a new object with every key and value the customer has, except phone and upiId: publicProfile({ name: 'Anjali', visits: 12, phone: '98450 12345', upiId: 'anjali@okbank' }) gives { name: 'Anjali', visits: 12 }. Other keys, such as a nested address, come along as they are.
 The result must not have a phone or upiId key at all, not even one holding undefined. The customer you are given must not change, so do not delete from it. A customer with only some of those keys works too: publicProfile({ name: 'Ravi', phone: '1' }) gives { name: 'Ravi' }
 
-## 5. `Interview` predictions, references, keys and in
+## 6. `Interview` predictions, references, keys and in
 
 Export predictions, an array of seven values: what each of the seven numbered lines in the comment above it gives, in the same order. Write them as real values (numbers, true or false, undefined), not as text.
 The check runs the same code and compares.
