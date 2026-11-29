@@ -39,7 +39,7 @@ export function menuLines(prices) {
   return Object.entries(prices).map(([item, price]) => `${item}: ${price}`);
 }
 
-console.log("Task 1: menu board lines from the object");
+console.log("Task 1: menu board lines from the object ---");
 
 console.log(menuLines(menu)); // ['Masala chai: ₹40', 'Cutting chai: ₹25', 'Bun maska: ₹35', 'Parle-G: ₹10']
 console.log(menuLines({})); // []
