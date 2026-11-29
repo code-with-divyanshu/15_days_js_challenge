@@ -22,6 +22,7 @@ The repository currently contains two chapters:
 | 12      | Sorting and searching    | `sort`, `localeCompare`, `binary search`, and custom sorting                   |
 | 13      | Objects                  | `objects`, object manipulation, and object iteration                           |
 | 14      | Object methods           | `Object.keys`, `Object.values`, `Object.entries`, and object manipulation      |
+| 15      | Destructuring            | `destructuring`, default values, and nested destructuring                      |
 
 More chapters can be added as the challenge progresses.
 
@@ -71,6 +72,9 @@ More chapters can be added as the challenge progresses.
 ├── Day_14_object_methods/
 │   ├── Readme.md
 │   └── script.js
+├── Day_15_destructuring/
+│   ├── Readme.md
+│   └── script.js
 └── Readme.md
 ```
 
@@ -113,7 +117,7 @@ Each chapter contains:
 - [x] Chapter 12 - Sorting and Searching
 - [x] Chapter 13 - Objects
 - [x] Chapter 14 - Object Methods
-- [ ] Chapter 15
+- [x] Chapter 15 - Destructuring
 
 ## Acknowledgement
 
