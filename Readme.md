@@ -21,6 +21,7 @@ The repository currently contains two chapters:
 | 11      | Array methods            | `array` methods, filter, map, reduce, and other array operations               |
 | 12      | Sorting and searching    | `sort`, `localeCompare`, `binary search`, and custom sorting                   |
 | 13      | Objects                  | `objects`, object manipulation, and object iteration                           |
+| 14      | Object methods           | `Object.keys`, `Object.values`, `Object.entries`, and object manipulation      |
 
 More chapters can be added as the challenge progresses.
 
@@ -67,6 +68,9 @@ More chapters can be added as the challenge progresses.
 ├── Day_13_objects/
 │   ├── Readme.md
 │   └── script.js
+├── Day_14_object_methods/
+│   ├── Readme.md
+│   └── script.js
 └── Readme.md
 ```
 
@@ -108,7 +112,7 @@ Each chapter contains:
 - [x] Chapter 11 - Array Methods
 - [x] Chapter 12 - Sorting and Searching
 - [x] Chapter 13 - Objects
-- [ ] Chapter 14
+- [x] Chapter 14 - Object Methods
 - [ ] Chapter 15
 
 ## Acknowledgement
