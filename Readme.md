@@ -119,6 +119,10 @@ Each chapter contains:
 - [x] Chapter 14 - Object Methods
 - [x] Chapter 15 - Destructuring
 
+## Challenge Completed
+
+![15 Days of JavaScript - Day 15](./15-days-of-javascript-day-15.png)
+
 ## Acknowledgement
 
 This challenge follows the JavaScript learning material from [Chai aur Code](https://www.youtube.com/@chaiaurcode).
